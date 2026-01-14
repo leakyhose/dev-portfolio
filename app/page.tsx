@@ -77,14 +77,14 @@ export default function Home() {
                 Interested in application and integration of AI and ML in technologies, data science, and full-stack development.
               </p>
               <p className="text-base leading-loose">
-                Also interested in the NBA, ancient/medieval history, 3d blender animation, and the world&apos;s biggest Russell Westbrook fan.
+                Also interested in the NBA, ancient/medieval history, 3d blender animation.
               </p>
             </div>
           </div>
           <div className="pt-16 mt-10 text-center">
             <h3 className="text-xs uppercase tracking-[0.3em] text-burgundy mb-8">Technologies</h3>
             <div className="flex flex-wrap justify-center gap-4">
-              {['TypeScript', 'React', 'Next.js', 'Node.js', 'Python', 'PostgreSQL', 'Tailwind CSS', 'Git'].map((tech) => (
+              {['TypeScript', 'React', 'Next.js', 'Node.js', 'Python', 'PostgreSQL', 'Tailwind CSS', 'Git', 'Socket.IO', 'AWS EC2', 'AWS Lambda', 'AWS DynamoDB', 'Docker', 'OpenAI API', 'FastText', 'Flask', 'pandas', 'NumPy'].map((tech) => (
                 <span key={tech} className="text-sm text-neutral-400">
                   {tech}
                 </span>
