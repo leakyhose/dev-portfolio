@@ -115,11 +115,19 @@ export default function Home() {
               <p className="text-neutral-500 mb-4 leading-relaxed text-sm">
 Multiplayer web-based flashcard and trivia app with AI-generated multiple-choice questions. Compete live with friends using your own decks or play community-published sets.              </p>
               <div className="flex flex-wrap gap-3 text-xs text-neutral-400">
+                <span>TypeScript</span>
+                <span>·</span>
                 <span>React</span>
                 <span>·</span>
-                <span>Node.js</span>
+                <span>Socket.IO</span>
+                <span>·</span>
+                <span>AWS EC2</span>
+                <span>·</span>
+                <span>Docker</span>
                 <span>·</span>
                 <span>PostgreSQL</span>
+                <span>·</span>
+                <span>OpenAI API</span>
               </div>
             </article>
 
@@ -136,14 +144,24 @@ Multiplayer web-based flashcard and trivia app with AI-generated multiple-choice
                 NYT's Connections Solver
               </h3>
               <p className="text-neutral-500 mb-4 leading-relaxed text-sm">
-                Algorithm that solves NYT's Connecitons problems with 85%+ accuracy using natural language processing, clustering, and semantic similarity techniques.
+                Algorithm that solves NYT&aposs Connecitons problems with 85%+ accuracy using natural language processing, clustering, and semantic similarity techniques.
               </p>
               <div className="flex flex-wrap gap-3 text-xs text-neutral-400">
-                <span>TypeScript</span>
+                <span>Python</span>
                 <span>·</span>
-                <span>Next.js</span>
+                <span>FastText</span>
                 <span>·</span>
-                <span>MongoDB</span>
+                <span>Flask</span>
+                <span>·</span>
+                <span>React</span>
+                <span>·</span>
+                <span>AWS DynamoDB</span>
+                <span>·</span>
+                <span>AWS Lambda</span>
+                <span>·</span>
+                <span>pandas</span>
+                <span>·</span>
+                <span>NumPy</span>
               </div>
             </article>
 
@@ -165,9 +183,7 @@ Multiplayer web-based flashcard and trivia app with AI-generated multiple-choice
               <div className="flex flex-wrap gap-3 text-xs text-neutral-400">
                 <span>Python</span>
                 <span>·</span>
-                <span>FastAPI</span>
-                <span>·</span>
-                <span>D3.js</span>
+                <span>REST APIs</span>
               </div>
             </article>
 
@@ -189,7 +205,9 @@ Multiplayer web-based flashcard and trivia app with AI-generated multiple-choice
               <div className="flex flex-wrap gap-3 text-xs text-neutral-400">
                 <span>Next.js</span>
                 <span>·</span>
-                <span>MDX</span>
+                <span>React</span>
+                <span>·</span>
+                <span>TypeScript</span>
                 <span>·</span>
                 <span>Tailwind CSS</span>
               </div>
