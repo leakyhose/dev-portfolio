@@ -62,7 +62,7 @@ export default function Home() {
           </ul>
         </nav>
         
-        <div className="absolute bottom-12 left-1/2 -translate-x-1/2 animate-bounce">
+        <a href="#about" className="absolute bottom-12 left-1/2 -translate-x-1/2 animate-bounce cursor-pointer hover:text-burgundy transition-colors">
           <svg 
             width="20" 
             height="20" 
@@ -70,11 +70,10 @@ export default function Home() {
             fill="none" 
             stroke="currentColor" 
             strokeWidth="1.5"
-            className="black"
           >
             <path d="M19 9l-7 7-7-7" />
           </svg>
-        </div>
+        </a>
 
         
       </section>
@@ -115,6 +114,18 @@ export default function Home() {
               ))}
             </div>
           </div>
+          <a href="#projects" className="block mt-20 animate-bounce cursor-pointer hover:text-burgundy transition-colors mx-auto w-fit">
+            <svg 
+              width="20" 
+              height="20" 
+              viewBox="0 0 24 24" 
+              fill="none" 
+              stroke="currentColor" 
+              strokeWidth="1.5"
+            >
+              <path d="M19 9l-7 7-7-7" />
+            </svg>
+          </a>
         </div>
       </section>
 
@@ -283,6 +294,18 @@ Multiplayer web-based flashcard and trivia app with AI-generated multiple-choice
             </article>
 
           </div>
+          <a href="#contact" className="block mt-20 animate-bounce cursor-pointer hover:text-burgundy transition-colors mx-auto w-fit">
+            <svg 
+              width="20" 
+              height="20" 
+              viewBox="0 0 24 24" 
+              fill="none" 
+              stroke="currentColor" 
+              strokeWidth="1.5"
+            >
+              <path d="M19 9l-7 7-7-7" />
+            </svg>
+          </a>
         </div>
       </section>
 
