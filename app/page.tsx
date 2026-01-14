@@ -60,7 +60,7 @@ export default function Home() {
             About
           </h2>
           <div className="flex flex-col md:flex-row items-center gap-12 md:gap-16">
-            <div className="w-40 h-40 md:w-48 md:h-48 rounded-full overflow-hidden relative flex-shrink-0">
+            <div className="w-40 h-40 md:w-48 md:h-48 rounded-full overflow-hidden relative shrink-0">
               <Image 
                 src="/fonts/images/yimingsu.png" 
                 alt="Yiming Su" 
@@ -76,7 +76,7 @@ export default function Home() {
                 Interested in application and integration of AI and ML in technologies, data science, and full-stack development.
               </p>
               <p className="text-base leading-loose">
-                Also interested in the NBA, ancient/medieval history, 3d blender animation, and the world's biggest Russell Westbrook fan.
+                Also interested in the NBA, ancient/medieval history, 3d blender animation, and the world&apos;s biggest Russell Westbrook fan.
               </p>
             </div>
           </div>
@@ -141,10 +141,10 @@ Multiplayer web-based flashcard and trivia app with AI-generated multiple-choice
                 />
               </div>
               <h3 className="text-xl font-medium text-black mb-3 group-hover:text-burgundy transition-colors">
-                NYT's Connections Solver
+                NYT&apos;s Connections Solver
               </h3>
               <p className="text-neutral-500 mb-4 leading-relaxed text-sm">
-                Algorithm that solves NYT&aposs Connecitons problems with 85%+ accuracy using natural language processing, clustering, and semantic similarity techniques.
+                Algorithm that solves NYT&apos;s Connections problems with 85%+ accuracy using natural language processing, clustering, and semantic similarity techniques.
               </p>
               <div className="flex flex-wrap gap-3 text-xs text-neutral-400">
                 <span>Python</span>
