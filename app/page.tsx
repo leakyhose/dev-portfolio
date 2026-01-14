@@ -54,7 +54,7 @@ export default function Home() {
         
       </section>
 
-      <section id="about" className="min-h-screen flex items-center justify-center py-32 px-8">
+      <section id="about" className="min-h-screen pt-20 pb-32 px-8">
         <div className="max-w-4xl mx-auto">
           <h2 className="text-xs uppercase tracking-[0.3em] text-burgundy mb-16 text-center">
             About
@@ -93,8 +93,8 @@ export default function Home() {
         </div>
       </section>
 
-      <section id="projects" className="min-h-screen py-32 px-8 flex flex-col items-center justify-center">
-        <div className="w-full max-w-4xl">
+      <section id="projects" className="min-h-screen pt-20 pb-32 px-8">
+        <div className="w-full max-w-4xl mx-auto">
           <h2 className="text-xs uppercase tracking-[0.3em] text-burgundy mb-20 text-center">
             Projects
           </h2>
@@ -218,7 +218,7 @@ Multiplayer web-based flashcard and trivia app with AI-generated multiple-choice
       </section>
 
       {/* Contact Section */}
-      <section id="contact" className="min-h-screen flex items-center justify-center py-32 px-8">
+      <section id="contact" className="min-h-screen pt-20 pb-32 px-8">
         <div className="max-w-xl mx-auto text-center">
           <p className="text-3xl md:text-4xl text-black font-light mb-10">
             Contact Me
