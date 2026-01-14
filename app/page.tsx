@@ -55,29 +55,39 @@ export default function Home() {
       </section>
 
       <section id="about" className="min-h-screen flex items-center justify-center py-32 px-8">
-        <div className="max-w-2xl mx-auto text-center">
-          <h2 className="text-xs uppercase tracking-[0.3em] text-burgundy mb-16">
+        <div className="max-w-4xl mx-auto">
+          <h2 className="text-xs uppercase tracking-[0.3em] text-burgundy mb-16 text-center">
             About
           </h2>
-          <div className="space-y-10 text-neutral-500 leading-loose">
-            <p className="text-2xl md:text-3xl text-black font-light leading-relaxed">
-              Student and software developer at UBC. Previously interned at Nokia.
-            </p>
-            <p className="text-base leading-loose">
-              Interested in application and integration of AI and ML in technologies, data science, and full-stack development.
-            </p>
-            <p className="text-base leading-loose">
-              Also interested in the NBA, ancient/medieval history, 3d blender animation, and the world's biggest Russell Westbrook fan.
-            </p>
-            <div className="pt-16 mt-10">
-              <h3 className="text-xs uppercase tracking-[0.3em] text-burgundy mb-8">Technologies</h3>
-              <div className="flex flex-wrap justify-center gap-4">
-                {['TypeScript', 'React', 'Next.js', 'Node.js', 'Python', 'PostgreSQL', 'Tailwind CSS', 'Git'].map((tech) => (
-                  <span key={tech} className="text-sm text-neutral-400">
-                    {tech}
-                  </span>
-                ))}
-              </div>
+          <div className="flex flex-col md:flex-row items-center gap-12 md:gap-16">
+            <div className="w-40 h-40 md:w-48 md:h-48 rounded-full overflow-hidden relative flex-shrink-0">
+              <Image 
+                src="/fonts/images/yimingsu.png" 
+                alt="Yiming Su" 
+                fill
+                className="object-cover"
+              />
+            </div>
+            <div className="space-y-6 text-neutral-500 leading-loose text-center md:text-left">
+              <p className="text-2xl md:text-3xl text-black font-light leading-relaxed">
+                Student and software developer at UBC. Previously interned at Nokia.
+              </p>
+              <p className="text-base leading-loose">
+                Interested in application and integration of AI and ML in technologies, data science, and full-stack development.
+              </p>
+              <p className="text-base leading-loose">
+                Also interested in the NBA, ancient/medieval history, 3d blender animation, and the world's biggest Russell Westbrook fan.
+              </p>
+            </div>
+          </div>
+          <div className="pt-16 mt-10 text-center">
+            <h3 className="text-xs uppercase tracking-[0.3em] text-burgundy mb-8">Technologies</h3>
+            <div className="flex flex-wrap justify-center gap-4">
+              {['TypeScript', 'React', 'Next.js', 'Node.js', 'Python', 'PostgreSQL', 'Tailwind CSS', 'Git'].map((tech) => (
+                <span key={tech} className="text-sm text-neutral-400">
+                  {tech}
+                </span>
+              ))}
             </div>
           </div>
         </div>
@@ -162,7 +172,14 @@ Multiplayer web-based flashcard and trivia app with AI-generated multiple-choice
             </article>
 
             <article className="group">
-              <div className="aspect-video bg-neutral-100 mb-6 rounded-sm"></div>
+              <div className="aspect-video bg-neutral-100 mb-6 rounded-sm overflow-hidden relative">
+                <Image 
+                  src="/fonts/images/devportfolio.png" 
+                  alt="Personal Portfolio" 
+                  fill
+                  className="object-cover object-center"
+                />
+              </div>
               <h3 className="text-xl font-medium text-black mb-3 group-hover:text-burgundy transition-colors">
                 Personal Portfolio
               </h3>
