@@ -1,3 +1,5 @@
+import Image from "next/image";
+
 export default function Home() {
   return (
     <main className="bg-white">
@@ -89,11 +91,12 @@ export default function Home() {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-16">
             
             <article className="group">
-              <div className="aspect-video bg-neutral-100 mb-6 rounded-sm overflow-hidden">
-                <img 
+              <div className="aspect-video bg-neutral-100 mb-6 rounded-sm overflow-hidden relative">
+                <Image 
                   src="/fonts/images/racecardhome.png" 
                   alt="RaceCard.io" 
-                  className="w-full h-full object-cover object-center"
+                  fill
+                  className="object-cover object-center"
                 />
               </div>
               <h3 className="text-xl font-medium text-black mb-3 group-hover:text-burgundy transition-colors">
@@ -111,11 +114,12 @@ Multiplayer web-based flashcard and trivia app with AI-generated multiple-choice
             </article>
 
             <article className="group">
-              <div className="aspect-video bg-neutral-100 mb-6 rounded-sm overflow-hidden">
-                <img 
+              <div className="aspect-video bg-neutral-100 mb-6 rounded-sm overflow-hidden relative">
+                <Image 
                   src="/fonts/images/nytai.png" 
                   alt="NYT Connections Solver" 
-                  className="w-full h-full object-cover object-center"
+                  fill
+                  className="object-cover object-center"
                 />
               </div>
               <h3 className="text-xl font-medium text-black mb-3 group-hover:text-burgundy transition-colors">
@@ -134,11 +138,12 @@ Multiplayer web-based flashcard and trivia app with AI-generated multiple-choice
             </article>
 
             <article className="group">
-              <div className="aspect-video bg-neutral-100 mb-6 rounded-sm overflow-hidden">
-                <img 
+              <div className="aspect-video bg-neutral-100 mb-6 rounded-sm overflow-hidden relative">
+                <Image 
                   src="/fonts/images/opentriviadatabase.png" 
                   alt="Open Trivia Dataset" 
-                  className="w-full h-full object-cover object-center"
+                  fill
+                  className="object-cover object-center"
                 />
               </div>
               <h3 className="text-xl font-medium text-black mb-3 group-hover:text-burgundy transition-colors">
