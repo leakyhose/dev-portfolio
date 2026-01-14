@@ -1,12 +1,36 @@
+"use client";
+
 import Image from "next/image";
 import Link from "next/link";
+import { useState, useEffect } from "react";
 
 export default function Home() {
+  const [darkMode, setDarkMode] = useState(true);
+
+  useEffect(() => {
+    if (darkMode) {
+      document.body.classList.remove("dark");
+    } else {
+      document.body.classList.add("dark");
+    }
+  }, [darkMode]);
+
   return (
-    <main className="bg-white">
+    <main className={`${darkMode ? "bg-white" : "bg-[#0a0a0a]"} transition-colors duration-300`}>
       
+      {/* Dark mode toggle */}
+      <div className="fixed top-6 right-6 z-50">
+        <input
+          type="checkbox"
+          className="l"
+          checked={darkMode}
+          onChange={() => setDarkMode(!darkMode)}
+          aria-label="Toggle dark mode"
+        />
+      </div>
+
       <section className="min-h-screen flex flex-col items-center justify-center relative gap-16">
-        <h1 className="text-6xl md:text-8xl font-bold tracking-tight text-black">
+        <h1 className={`text-6xl md:text-8xl font-bold tracking-tight ${darkMode ? "text-black" : "text-white"} transition-colors duration-300`}>
           Yiming Su
         </h1>
         <nav>
