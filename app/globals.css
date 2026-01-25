@@ -38,15 +38,23 @@ body {
 }
 
 .dark .text-neutral-500 {
-  color: #a3a3a3;
+  color: #d4d4d4;
 }
 
 .dark .text-neutral-400 {
-  color: #a3a3a3;
+  color: #d4d4d4;
 }
 
 .dark .border-neutral-100 {
   border-color: #262626;
+}
+
+.dark .text-burgundy {
+  color: #ef4444;
+}
+
+.dark .hover\:text-burgundy:hover {
+  color: #ef4444;
 }
 
 /* Toggle switch styles */
@@ -132,4 +140,27 @@ body {
 /* Other States */
 .l:focus {
   outline: 0;
+}
+
+/* Highlight pill style */
+@layer utilities {
+  .highlight-pill {
+    background-color: #722F37;
+    color: #ffffff !important;
+    padding: 0.1em 0.4em;
+    border-radius: 0.25em;
+    font-weight: 500;
+  }
+
+  .highlight-pill-teal {
+    background-color: #0d9488;
+    color: #ffffff !important;
+    padding: 0.1em 0.4em;
+    border-radius: 0.25em;
+    font-weight: 500;
+  }
+
+  .l-vertical {
+    transform: rotate(90deg);
+  }
 }
