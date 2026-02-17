@@ -84,7 +84,7 @@ export default function Home() {
           <div className="flex flex-col md:flex-row items-center gap-12 md:gap-16">
             <div className="w-40 h-40 md:w-48 md:h-48 rounded-full overflow-hidden relative shrink-0">
               <Image 
-                src="/fonts/images/yimingsu.png" 
+                src="/fonts/images/yimingsu.jpg" 
                 alt="Yiming Su" 
                 fill
                 className="object-cover"
@@ -140,7 +140,7 @@ export default function Home() {
                 <a href="https://racecard.io" target="_blank" rel="noopener noreferrer" className="block w-full md:w-3/5">
                   <div className="aspect-video bg-neutral-100 rounded-sm overflow-hidden relative group-hover:shadow-lg transition-shadow duration-300">
                     <Image
-                      src="/fonts/images/racecardhome.png"
+                      src="/fonts/images/racecardhome.gif"
                       alt="RaceCard.io"
                       fill
                       className="object-cover object-center group-hover:scale-[1.02] transition-transform duration-500"
@@ -188,7 +188,7 @@ export default function Home() {
                 <a href="https://leakyhose.github.io/nyt-connections-ai" target="_blank" rel="noopener noreferrer" className="block w-full md:w-3/5">
                   <div className="aspect-video bg-neutral-100 rounded-sm overflow-hidden relative group-hover:shadow-lg transition-shadow duration-300">
                     <Image
-                      src="/fonts/images/nytai.png"
+                      src="/fonts/images/nytai.gif"
                       alt="NYT Connections Solver"
                       fill
                       className="object-cover object-center group-hover:scale-[1.02] transition-transform duration-500"

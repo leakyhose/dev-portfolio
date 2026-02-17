@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import localFont from "next/font/local";
+import Script from "next/script";
 import "./globals.css";
 
 const ibmPlexMono = localFont({
@@ -47,6 +48,14 @@ export default function RootLayout({
     <html lang="en" suppressHydrationWarning>
       <body className={`${ibmPlexMono.variable} font-mono`}>
         {children}
+        <Script
+          src="https://cdn.botpress.cloud/webchat/v3.6/inject.js"
+          strategy="afterInteractive"
+        />
+        <Script
+          src="https://files.bpcontent.cloud/2026/02/16/22/20260216222158-X0TT4EXB.js"
+          strategy="afterInteractive"
+        />
       </body>
     </html>
   );
